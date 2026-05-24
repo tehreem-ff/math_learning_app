@@ -1,0 +1,135 @@
+/* ── Base ───────────────────────────────────────────────────────────── */
+.root {
+    -fx-background-color: #FDE8F0;
+    -fx-font-family: "Constantia";
+}
+
+/* ── Typography ─────────────────────────────────────────────────────── */
+.label {
+    -fx-text-fill: #4B1535;
+    -fx-font-size: 14px;
+}
+
+.title {
+    -fx-font-size: 48px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #850101;
+}
+
+/* ── Buttons ────────────────────────────────────────────────────────── */
+.button {
+    -fx-background-color: #C2185B;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 13px;
+    -fx-background-radius: 12;
+    -fx-padding: 8 18;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #880E4F;
+}
+
+.button:pressed {
+    -fx-background-color: #4A0026;
+}
+
+.primary-btn {
+    -fx-background-color: #F48FB1;
+    -fx-text-fill: #4A0026;
+    -fx-font-weight: bold;
+}
+
+.primary-btn:hover {
+    -fx-background-color: #E91E8C;
+    -fx-text-fill: #FFFFFF;
+}
+
+/* ── TextArea ────────────────────────────────────────────────────────── */
+.text-area {
+    -fx-background-radius: 10;
+    -fx-control-inner-background: #FFF0F6;
+    -fx-text-fill: #3B0024;
+    -fx-font-size: 13px;
+    -fx-border-color: #F48FB1;
+    -fx-border-radius: 10;
+}
+
+.text-area .scroll-pane {
+    -fx-background-color: transparent;
+}
+
+/* ── TextField ───────────────────────────────────────────────────────── */
+.text-field {
+    -fx-background-color: #FFF0F6;
+    -fx-text-fill: #3B0024;
+    -fx-background-radius: 10;
+    -fx-padding: 8 12;
+    -fx-font-size: 13px;
+    -fx-border-color: #CE93D8;
+    -fx-border-radius: 10;
+}
+
+/* ── RadioButton ─────────────────────────────────────────────────────── */
+.radio-button {
+    -fx-text-fill: #4B1535;
+}
+
+.radio-button:selected {
+    -fx-text-fill: #880E4F;
+}
+
+/* ── Separator ───────────────────────────────────────────────────────── */
+.separator .line {
+    -fx-border-color: #F48FB1;
+}
+
+/* ── TableView ───────────────────────────────────────────────────────── */
+.table-view {
+    -fx-background-color: #FFF0F6;
+    -fx-border-color: #F48FB1;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #FCE4EC;
+}
+
+.table-view .column-header {
+    -fx-background-color: #F8BBD9;
+    -fx-text-fill: #880E4F;
+}
+
+.table-view .table-row-cell {
+    -fx-background-color: #FFF0F6;
+    -fx-text-fill: #3B0024;
+}
+
+.table-view .table-row-cell:odd {
+    -fx-background-color: #FCE4EC;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #F48FB1;
+}
+
+.table-cell {
+    -fx-text-fill: #3B0024;
+}
+
+/* ── ProgressBar ─────────────────────────────────────────────────────── */
+.progress-bar .track {
+    -fx-background-color: #F8BBD9;
+    -fx-background-radius: 6;
+}
+
+.progress-bar .bar {
+    -fx-background-color: #C2185B;
+    -fx-background-radius: 6;
+}
+
+/* ── VBox / HBox transparent background ─────────────────────────────── */
+.vbox, .hbox {
+    -fx-background-color: transparent;
+}

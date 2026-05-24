@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.mathapp.controller.HistoryController"
+      spacing="20"
+      style="-fx-padding: 36;">
+
+    <!-- ── Header ─────────────────────────────────────────────────── -->
+    <HBox alignment="CENTER_LEFT" spacing="16">
+        <Button fx:id="btnBack"
+                text="← Back"
+                onAction="#onBack"/>
+        <Label text="My Performance History"
+               style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+    </HBox>
+
+    <Separator/>
+
+    <!-- ── No-data placeholder ────────────────────────────────────── -->
+    <Label fx:id="lblNoData"
+           text="No sessions completed yet. Start practising to see your progress here!"
+           wrapText="true"
+           visible="false"
+           managed="false"
+           style="-fx-font-size: 14px; -fx-text-fill: gray;"/>
+
+    <!-- ── Performance table ──────────────────────────────────────── -->
+    <TableView fx:id="tableHistory" prefHeight="320">
+        <columns>
+            <TableColumn fx:id="colTopic"      text="Topic"       prefWidth="130"/>
+            <TableColumn fx:id="colDifficulty" text="Difficulty"  prefWidth="130"/>
+            <TableColumn fx:id="colSessions"   text="Sessions"    prefWidth="80"/>
+            <TableColumn fx:id="colAccuracy"   text="Accuracy"    prefWidth="90"/>
+            <TableColumn fx:id="colAnswered"   text="Total Qs"    prefWidth="80"/>
+        </columns>
+        <placeholder>
+            <Label text="No data yet."/>
+        </placeholder>
+    </TableView>
+
+</VBox>

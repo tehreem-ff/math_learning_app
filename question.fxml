@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.mathapp.controller.QuestionController"
+      spacing="18"
+      style="-fx-padding: 36;">
+
+    <!-- Define ToggleGroup here so it can be referenced by RadioButtons -->
+    <fx:define>
+        <ToggleGroup fx:id="mcqToggleGroup"/>
+    </fx:define>
+
+    <!-- Header row -->
+    <HBox alignment="CENTER_LEFT" spacing="16">
+        <Button fx:id="btnBack"
+                text="← Back"
+                onAction="#onBack"/>
+        <Label fx:id="lblTopicAndDifficulty"
+               text="Topic — Difficulty"
+               style="-fx-font-size: 13px; -fx-text-fill: gray;"/>
+    </HBox>
+
+    <Separator/>
+
+    <!-- Question text -->
+    <Label text="Question:" style="-fx-font-weight: bold;"/>
+
+    <!-- Plain-text fallback (shown when no LaTeX) -->
+    <TextArea fx:id="taQuestion"
+              wrapText="true"
+              editable="false"
+              prefHeight="100"
+              style="-fx-font-size: 14px;"/>
+
+    <!-- LaTeX pane (shown instead of taQuestion for math) -->
+    <VBox fx:id="mathPane"
+          visible="false"
+          managed="false"
+          prefHeight="100"/>
+
+    <!-- MCQ panel -->
+    <VBox fx:id="mcqPanel" spacing="10" visible="false" managed="false">
+        <Label text="Choose an answer:" style="-fx-font-weight: bold;"/>
+        <RadioButton fx:id="rbA" toggleGroup="$mcqToggleGroup" style="-fx-font-size: 13px;"/>
+        <RadioButton fx:id="rbB" toggleGroup="$mcqToggleGroup" style="-fx-font-size: 13px;"/>
+        <RadioButton fx:id="rbC" toggleGroup="$mcqToggleGroup" style="-fx-font-size: 13px;"/>
+        <RadioButton fx:id="rbD" toggleGroup="$mcqToggleGroup" style="-fx-font-size: 13px;"/>
+    </VBox>
+
+    <!-- Input panel -->
+    <VBox fx:id="inputPanel" spacing="8" visible="false" managed="false">
+        <Label text="Your answer:" style="-fx-font-weight: bold;"/>
+        <TextField fx:id="tfAnswer"
+                   promptText="Type your answer here…"
+                   style="-fx-font-size: 13px;"/>
+    </VBox>
+
+    <!-- Submit button -->
+    <Button fx:id="btnSubmit"
+            text="Submit Answer"
+            prefWidth="160" prefHeight="38"
+            style="-fx-font-size: 13px;"
+            onAction="#onSubmit"/>
+
+    <!-- Feedback + explanation -->
+    <Separator fx:id="separatorFeedback" visible="false" managed="false"/>
+
+    <VBox fx:id="feedbackPanel" spacing="10" visible="false" managed="false">
+
+        <Label fx:id="lblResult"
+               text=""
+               style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+        <Label text="Explanation:" style="-fx-font-weight: bold;"/>
+
+        <TextArea fx:id="taExplanation"
+                  wrapText="true"
+                  editable="false"
+                  prefHeight="140"
+                  style="-fx-font-size: 13px;"/>
+
+        <Label fx:id="lblDifficultyChange"
+               text=""
+               style="-fx-font-size: 12px; -fx-text-fill: steelblue;"/>
+
+        <!-- Navigation shown after submission -->
+        <HBox spacing="12">
+            <Button fx:id="btnNextQuestion"
+                    text="Next Question"
+                    prefHeight="36"
+                    style="-fx-font-size: 13px;"
+                    onAction="#onNextQuestion"/>
+            <Button fx:id="btnFinishSession"
+                    text="Finish Session"
+                    prefHeight="36"
+                    style="-fx-font-size: 13px;"
+                    onAction="#onFinishSession"/>
+            <Button fx:id="btnChangeTopic"
+                    text="Change Topic"
+                    prefHeight="36"
+                    style="-fx-font-size: 13px;"
+                    onAction="#onBack"/>
+        </HBox>
+
+    </VBox>
+
+</VBox>

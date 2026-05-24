@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.mathapp.controller.ResultController"
+      spacing="20"
+      alignment="CENTER"
+      style="-fx-padding: 40;">
+
+    <!-- ── Title ─────────────────────────────────────────────────── -->
+    <Label text="Session Complete!"
+           style="-fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #850101;"/>
+
+    <Separator/>
+
+    <!-- ── Topic ─────────────────────────────────────────────────── -->
+    <Label fx:id="lblTopicName"
+           text="Topic: —"
+           style="-fx-font-size: 14px; -fx-text-fill: gray;"/>
+
+    <!-- ── Score percentage ───────────────────────────────────────── -->
+    <Label fx:id="lblScore"
+           text="0%"
+           style="-fx-font-size: 52px; -fx-font-weight: bold;"/>
+
+    <!-- ── Progress bar ───────────────────────────────────────────── -->
+    <ProgressBar fx:id="pbScore"
+                 progress="0"
+                 prefWidth="320"
+                 prefHeight="20"/>
+
+    <!-- ── Grade ─────────────────────────────────────────────────── -->
+    <Label fx:id="lblGrade"
+           text="Grade: —"
+           style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+    <!-- ── Correct / total ───────────────────────────────────────── -->
+    <Label fx:id="lblCorrect"
+           text="— / — correct"
+           style="-fx-font-size: 14px;"/>
+
+    <!-- ── Difficulty reached ─────────────────────────────────────── -->
+    <Label fx:id="lblDifficulty"
+           text="Final difficulty: —"
+           style="-fx-font-size: 13px; -fx-text-fill: steelblue;"/>
+
+    <Separator/>
+
+    <!-- ── Motivational message ───────────────────────────────────── -->
+    <Label fx:id="lblMessage"
+           text=""
+           wrapText="true"
+           style="-fx-font-size: 14px; -fx-text-fill: #850101;"
+           maxWidth="400"/>
+
+    <!-- ── Action buttons ─────────────────────────────────────────── -->
+    <HBox spacing="16" alignment="CENTER">
+        <Button fx:id="btnPlayAgain"
+                text="Play Again"
+                prefWidth="140" prefHeight="38"
+                style="-fx-font-size: 13px;"
+                onAction="#onPlayAgain"/>
+
+        <Button fx:id="btnChooseTopic"
+                text="Choose Topic"
+                prefWidth="140" prefHeight="38"
+                style="-fx-font-size: 13px;"
+                onAction="#onChooseTopic"/>
+
+        <Button fx:id="btnHistory"
+                text="My History"
+                prefWidth="140" prefHeight="38"
+                style="-fx-font-size: 13px;"
+                onAction="#onHistory"/>
+    </HBox>
+
+</VBox>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.mathapp.controller.TopicController"
+      spacing="20"
+      alignment="CENTER"
+      style="-fx-padding: 40;">
+
+    <!-- Title -->
+    <Label text="Math Learning App"
+           style="-fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #850101;"/>
+
+    <Label text="Choose a topic to practice:"
+           style="-fx-font-size: 14px;"/>
+
+    <!-- Topic buttons -->
+    <VBox spacing="12" alignment="CENTER">
+
+        <Button fx:id="btnAlgebra"
+                text="Algebra"
+                prefWidth="220" prefHeight="45"
+                style="-fx-font-size: 14px;"
+                onAction="#onTopicSelected"/>
+
+        <Button fx:id="btnCalculus"
+                text="Calculus"
+                prefWidth="220" prefHeight="45"
+                style="-fx-font-size: 14px;"
+                onAction="#onTopicSelected"/>
+
+        <Button fx:id="btnTrigonometry"
+                text="Trigonometry"
+                prefWidth="220" prefHeight="45"
+                style="-fx-font-size: 14px;"
+                onAction="#onTopicSelected"/>
+
+        <Button fx:id="btnStatistics"
+                text="Statistics"
+                prefWidth="220" prefHeight="45"
+                style="-fx-font-size: 14px;"
+                onAction="#onTopicSelected"/>
+
+        <Button fx:id="btnGeometry"
+                text="Geometry"
+                prefWidth="220" prefHeight="45"
+                style="-fx-font-size: 14px;"
+                onAction="#onTopicSelected"/>
+
+    </VBox>
+
+    <!-- Status label — shown when AI is loading -->
+    <Label fx:id="lblStatus"
+           text=""
+           style="-fx-font-size: 12px; -fx-text-fill: gray;"/>
+
+    <Separator/>
+
+    <!-- History button -->
+    <Button fx:id="btnHistory"
+            text="My History"
+            prefWidth="180" prefHeight="36"
+            style="-fx-font-size: 13px;"
+            onAction="#onHistory"/>
+
+</VBox>

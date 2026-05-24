@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+
+<VBox spacing="20" alignment="CENTER"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.mathapp.controller.HomeController">
+
+    <Label text="Math Learning App" styleClass="title"/>
+
+    <Button text="Start Learning"
+            onAction="#goToTopics"
+            styleClass="primary-btn"/>
+
+</VBox>
+
